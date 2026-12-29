@@ -11,7 +11,7 @@
 
 # 📌 Overview
 
-Health care is a web-based Doctor Appointment Management System designed to simplify healthcare appointment scheduling.
+Health Connect is a web-based Doctor Appointment Management System designed to simplify healthcare appointment scheduling.
 
 The platform provides a centralized environment where patients can discover doctors and book appointments, doctors can manage their schedules, and administrators can oversee the entire system.
 
